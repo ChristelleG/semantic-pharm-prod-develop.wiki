@@ -12,3 +12,4 @@ It is good practice to list questions the ontology would enable to answer, this 
 *     What properties influence compressibility of an API?
 *     How is a Carr's index measured?
 *     What chemical descriptors influences solubility?
+*     What defines tabletability performance ?
