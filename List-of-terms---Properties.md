@@ -1,5 +1,7 @@
 Here a list of terms that pertains to **properties** in the Material Science Tetrahedron framework, how those are being measured and with which devices ?
 
+Shall we distinguish between mechanical properties and ohysicochemical properties ?
+
 #Molecular level
 
 
