@@ -15,9 +15,6 @@ Here a list of terms that pertains to **structure** (tentative definition: the a
 #Particle level
 
 
-#Surface level
-
-
 #Bulk powder level
 
 
