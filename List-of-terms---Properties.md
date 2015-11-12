@@ -7,8 +7,11 @@ Shall we distinguish between mechanical properties and physicochemical propertie
 *      **Charge**
 *      **Shape**
 *      **logP** - the logP is the logarithm of the octanol-water partition coefficient, which is determined from ratio of the molecules dissolved in octanol to those dissolved in pure un-ionized water upon mixture equilibration
-*     **2D molecular descriptors** : physical properties, subdivided surface areas, atom counts and bond counts, Kier&Hall connectivity, Kappa Shape Indices, Adjancy and Distance Matrix Descriptor, Pharmacophore Feature Descriptors, Partial Charge Descriptors
-*     **3D molecular descriptors** : potential energy descriptors, surface area, volume and shape descriptors, conformation dependent charge descriptors
+*     **logS** intrinsic aqueous solubility - measured by CheqSol method or shake-flask experiment 
+*     **enthalpy of sublimation** 
+*     **melting point** - is this the same as crystal melting point ?
+*     **2D molecular descriptors** : physical properties, subdivided surface areas, atom counts and bond counts, Kier&Hall connectivity, Kappa Shape Indices, Adjancy and Distance Matrix Descriptor, Pharmacophore Feature Descriptors, Partial Charge Descriptors - maybe this category better in structure as they are derived straighforward from the molecular formula ?
+*     **3D molecular descriptors** : potential energy descriptors, surface area, volume and shape descriptors, conformation dependent charge descriptors  maybe this category better in structure as they are derived straighforward from the molecular formula ?
 
 
 #Crystal level
@@ -20,6 +23,7 @@ Shall we distinguish between mechanical properties and physicochemical propertie
 *     **Plasticity** - measured by...
 *     **Elasticity** - measured by...
 *     **Melting point** - measured by...
+*     **Lattice energy**
 
 The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pubmed/17943933)
 
