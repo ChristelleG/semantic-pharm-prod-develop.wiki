@@ -25,4 +25,4 @@ The structure, properties, processing, performance tetrahedron should be reflect
 *       Granular level
 *       Finished product level
 
-Another source of inspiration is the Manufacturing Classification System initiative started a few years ago which attempt to capture pharmaceutical knowledge and provide a "_tool to pharmaceutical scientist to rank the feasibility of different processing routes for the manufacture of oral solid dosage forms based on selected properties of the API and needs of the formulation_"
+Another source of inspiration is the [Manufacturing Classification System](http://www.ncbi.nlm.nih.gov/pubmed/25162770) initiative started a few years ago which attempt to capture pharmaceutical knowledge and provide a "_tool to pharmaceutical scientist to rank the feasibility of different processing routes for the manufacture of oral solid dosage forms based on selected properties of the API and needs of the formulation_"
