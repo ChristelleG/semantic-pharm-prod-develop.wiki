@@ -39,8 +39,8 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Moisture content**
 *     **Compressibility**
 *     **Compactibility**
-*           **Bonding area**
-*           **Bonding strengh**
+-           **Bonding area**
+-           **Bonding strengh**
 *     **Cohesion**
 *     **Tabletability** - the relationship between tablet tensile strengh and compaction pressure
 
