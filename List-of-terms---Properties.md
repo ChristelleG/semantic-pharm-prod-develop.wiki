@@ -47,9 +47,23 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Surface Tension** - not sure this is in the right category
 *     **Wettability** - not sure this is in the right category
 
-
-
 #Granular level
+*     **Granule size**
+*     **Granule shape**
+*     **Deformation behaviour**
+
+#Coating level - ?is this category relevant?
+
+#Finished product level: Tablet 
+*     **Tensile strengh**
+*     **Tablet size**
+*     **Tablet weight**
+*     **Tablet color**
+*     **Tablet taste**
+
+#Finished product level: Solution 
 
 
-#Finished product level
+
+#Finished product: Gel
+
