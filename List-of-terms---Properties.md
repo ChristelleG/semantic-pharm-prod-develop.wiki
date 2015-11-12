@@ -55,11 +55,11 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 #Coating level - ?is this category relevant?
 
 #Finished product level: Tablet 
-*     **Tensile strengh**
-*     **Tablet size**
-*     **Tablet weight**
-*     **Tablet color**
-*     **Tablet taste**
+*     **Tensile Strengh**
+*     **Size**
+*     **Weight**
+*     **Color**
+*     **Taste**
 
 #Finished product level: Solution 
 
