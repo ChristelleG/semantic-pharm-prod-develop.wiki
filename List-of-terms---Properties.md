@@ -10,6 +10,8 @@ Shall we distinguish between mechanical properties and physicochemical propertie
 *     **logS** intrinsic aqueous solubility - measured by CheqSol method or shake-flask experiment 
 *     **enthalpy of sublimation** 
 *     **melting point** - is this the same as crystal melting point ?
+*     **solubility**
+*     **permeability**
 *     **2D molecular descriptors** : physical properties, subdivided surface areas, atom counts and bond counts, Kier&Hall connectivity, Kappa Shape Indices, Adjancy and Distance Matrix Descriptor, Pharmacophore Feature Descriptors, Partial Charge Descriptors - maybe this category better in structure as they are derived directly from the molecular formula ?
 *     **3D molecular descriptors** : potential energy descriptors, surface area, volume and shape descriptors, conformation dependent charge descriptors  maybe this category better in structure as they are derived directly from the molecular formula ?
 
