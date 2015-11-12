@@ -58,8 +58,10 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Bonding strengh**
 *     **Cohesion**
 *     **Tabletability** - the relationship between tablet tensile strengh and compaction pressure
-*     **Surface Tension** - not sure this is in the right category
-*     **Wettability** - not sure this is in the right category
+*     **Powder Density true and Bulk**
+*     **Blend uniformity**
+*     ?**Surface Tension** - not sure this is in the right category
+*     ?**Wettability** - not sure this is in the right category
 
 #Granular level
 *     **Granule size**
