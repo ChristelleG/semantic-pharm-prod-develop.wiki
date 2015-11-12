@@ -13,4 +13,10 @@ Here a list of terms that pertains to **properties** in the Material Science Tet
 #Surface level
 
 
-#
+#Bulk powder level
+
+
+#Granular level
+
+
+#Finished product level
