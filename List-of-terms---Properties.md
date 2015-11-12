@@ -14,16 +14,19 @@ Here a list of terms that pertains to **properties** in the Material Science Tet
 *     **Melting point** - measured by...
 
 #Particle level
-*     Particle shape - measured by image analysis, sieving - ex of instrument: morpho3G, Qicpic
-*     Particle size - measured by image analysis, sieving -  ex of instrument: morpho3G, Qicpic
-*     Particle distribution - measured by image analysis, sieving - ex of instrument: morpho3G, Qicpic
+*     **Particle shape** - measured by image analysis, sieving - ex of instrument: morpho3G, Qicpic
+*     **Particle size** - measured by image analysis, sieving -  ex of instrument: morpho3G, Qicpic
+*     **Particle distribution** - measured by image analysis, sieving - ex of instrument: morpho3G, Qicpic
 
 #Surface level
-*     Surface area
-*     Surface energy
+*     **Surface area** - measured by...
+*     **Surface energy** - measured by...
 
 #Bulk powder level
-
+*     **Electrostatic** - measured by...
+*     **Sticking** - measured by...
+*     **Tribological** (friction, lubrication, wear) - measured by...
+*     **Flow** - expressed as FFC (FLow function coefficient) ex of instrument: ring shear cell - mass flow and funnel patterns
 
 #Granular level
 
