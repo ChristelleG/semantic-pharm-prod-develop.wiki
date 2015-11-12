@@ -7,6 +7,8 @@ Shall we distinguish between mechanical properties and physicochemical propertie
 *      **Charge**
 *      **Shape**
 *      **logP** - the logP is the logarithm of the octanol-water partition coefficient, which is determined from ratio of the molecules dissolved in octanol to those dissolved in pure un-ionized water upon mixture equilibration
+*     **2D molecular descriptors** : physical properties, subdivided surface areas, atom counts and bond counts, Kier&Hall connectivity, Kappa Shape Indices, Adjancy and Distance Matrix Descriptor, Pharmacophore Feature Descriptors, Partial Charge Descriptors
+*     **3D molecular descriptors** : potential energy descriptors, surface area, volume and shape descriptors, conformation dependent charge descriptors
 
 
 #Crystal level
