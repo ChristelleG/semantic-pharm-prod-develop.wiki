@@ -37,12 +37,15 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Flow** - expressed as FFC (FLow function coefficient) ex of instrument: ring shear cell - mass flow and funnel patterns
 *     **Viscoelastic**
 *     **Moisture content**
+*     **Solvent content**
 *     **Compressibility**
 *     **Compactibility**
-8     **Bonding area**
+*     **Bonding area**
 *     **Bonding strengh**
 *     **Cohesion**
 *     **Tabletability** - the relationship between tablet tensile strengh and compaction pressure
+*     **Surface Tension** - not sure this is in the right category
+*     **Wettability** - not sure this is in the right category
 
 
 
