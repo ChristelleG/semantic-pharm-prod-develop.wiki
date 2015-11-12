@@ -1,4 +1,4 @@
-Here a list of terms that pertains to **properties** in the Material Science Tetrahedron framework, how those are being measured and with which devices ?
+Here a list of terms that pertains to **properties** (tentative definition: an essential or distinctive attribute or quality of a thing) in the Material Science Tetrahedron framework, how those are being measured and with which devices ?
 
 Shall we distinguish between mechanical properties and physicochemical properties ?
 
