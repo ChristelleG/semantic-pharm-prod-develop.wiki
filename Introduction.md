@@ -16,9 +16,13 @@ The intial idea is to build the ontology around the Material Science Tetrahedron
 A paper explaining the concept of the material science tetrahedron and relevance to pharmaceutical manufacturing can be found [here](http://www.ncbi.nlm.nih.gov/pubmed/18781623) 
 
 The structure, properties, processing, performance tetrahedron should be reflected at 4 different levels:
-      +Molecular level
-      +Crystal level
-      +Bulk powder level
-      +Granular level
-      +Finished product level
+      *Molecular level
+
+      *Crystal level
+
+      *Bulk powder level
+
+      *Granular level
+
+      *Finished product level
 
