@@ -39,8 +39,6 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Particle shape** - measured by image analysis, sieving - ex of instrument: morpho3G, Qicpic
 *     **Particle size** - measured by image analysis, sieving -  ex of instrument: morpho3G, Qicpic
 *     **Particle distribution** - measured by image analysis, sieving - ex of instrument: morpho3G, Qicpic
-
-#Surface level
 *     **Surface area** - measured by...
 *     **Surface energy** - measured by...
 
