@@ -141,3 +141,7 @@ Turndown Ratio between maximum capacity and minimum capacity of a machine
 **Uniformity** The homogeneity of the bulk form.
 
 **XRPD** X-ray particle diffraction, a way of measuring particle size.
+
+**QSPR** Quantitative Structure-Properties Relationship
+
+**QSAR** Quantitative Structure-Activity Relationship
