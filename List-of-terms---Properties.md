@@ -12,6 +12,12 @@ Here a list of terms that pertains to **properties** in the Material Science Tet
 *     **Plasticity** - measured by...
 *     **Elasticity** - measured by...
 *     **Melting point** - measured by...
+The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pubmed/17943933)
+*     **Molecular mobility** measured by thermoanalysis - isothermal micro-calorimetry, DSC, Temperature modulated scanning calorimetry (TMSC), MTDSC or measured by dielectric measurements - Dielectrix relaxation spectroscopy or measured by thermally stimulated depolarization current
+*     **Configurational entropy and enthalpy** measured by MTDSC
+*     **Crystallization** measured by solid-state NMR
+*     **Fragility** measured by DSC
+*     **Activation energy** measured by DSC, Dynamic mechanical analyzer
 
 #Particle level
 *     **Particle shape** - measured by image analysis, sieving - ex of instrument: morpho3G, Qicpic
