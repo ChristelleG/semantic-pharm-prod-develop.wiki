@@ -1,12 +1,11 @@
 Here a list of terms that pertains to **performance** (tentative definition: the desired properties of a material)
 
-*    **Appropriate Drug release profile**
-*    **Chemical Stability**
-*    **Drug content uniformity**
+
+*    **Chemical Stability** - solid stability, force degradatoin, chiral analysis, impurities identification/qualification
 *    **Manufacturability/ProcessCapability**  - Here comes the MCS classifications...the manufacturability performance can be assessed through the targeted value of a material
-*    **Bioavailability**
+*    **Bioavailability** - assess through the Biopharmaceutics Classification System (BCS), dissolution, solubility...
 *    **Efficacy**
-*    **Safety**
+*    **Safety** right target
 *    **Quality**
  
  
