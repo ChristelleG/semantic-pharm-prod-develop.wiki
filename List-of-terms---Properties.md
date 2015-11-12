@@ -30,7 +30,7 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Surface area** - measured by...
 *     **Surface energy** - measured by...
 
-#Bulk powder level
+#Bulk, powder level
 *     **Electrostatic** - measured by...
 *     **Sticking** - measured by...
 *     **Tribological** (friction, lubrication, wear) - measured by...
@@ -40,6 +40,9 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Compressibility**
 *     **Compactibility**
 *     **Cohesion**
+*     **Tabletability** - the relationship between tablet tensile strengh and compaction pressure
+*     **Bonding area**
+*     **Bonding strengh**
 
 
 #Granular level
