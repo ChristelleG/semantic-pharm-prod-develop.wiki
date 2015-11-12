@@ -26,6 +26,8 @@ Shall we distinguish between mechanical properties and physicochemical propertie
 *     **Elasticity** - measured by...
 *     **Melting point** - measured by...
 *     **Lattice energy**
+*     **Amorphous content**
+*     **solid form/salt**
 
 The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pubmed/17943933)
 
