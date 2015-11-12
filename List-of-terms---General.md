@@ -1,4 +1,4 @@
-Here a list of terms with definition the ontolgy should include:
+Here a list of general terms for consideration in the ontology:
 
 **21CFR11** FDA regulations on electronic records
 
