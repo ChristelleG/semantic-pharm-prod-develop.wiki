@@ -27,6 +27,12 @@ Here a list of terms that pertains to **properties** in the Material Science Tet
 *     **Sticking** - measured by...
 *     **Tribological** (friction, lubrication, wear) - measured by...
 *     **Flow** - expressed as FFC (FLow function coefficient) ex of instrument: ring shear cell - mass flow and funnel patterns
+*     **Viscoelastic**
+*     **Moisture content**
+*     **Compressibility**
+*     **Compactibility**
+*     **Cohesion**
+
 
 #Granular level
 
