@@ -8,3 +8,23 @@ Here a list of terms that pertains to **structure** (tentative definition: the a
 *      **3D skeleton graph**
 *      **2D coordinates**
 *      **3D coordinates**
+
+#Crystal level
+*      **Polymorphism**
+
+#Particle level
+
+
+#Surface level
+
+
+#Bulk powder level
+
+
+#Granular level
+*        **Porosity**
+
+
+#Finished product level : tablet
+*       **?Concentration of individual component**
+*       **Porosity**
