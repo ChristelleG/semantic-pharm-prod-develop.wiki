@@ -74,6 +74,7 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Weight**
 *     **Color**
 *     **Taste**
+*     **Hardness**
 
 #Finished product level: Solution 
 
