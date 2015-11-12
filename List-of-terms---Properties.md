@@ -8,6 +8,7 @@ Shall we distinguish between mechanical properties and physicochemical propertie
 *      **Shape**
 *      **logP** - the logP is the logarithm of the octanol-water partition coefficient, which is determined from ratio of the molecules dissolved in octanol to those dissolved in pure un-ionized water upon mixture equilibration
 
+
 #Crystal level
 *     **Brittleness** - measured by...
 *     **Color** - measured by...
