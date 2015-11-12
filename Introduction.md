@@ -17,8 +17,10 @@ A paper explaining the concept of the material science tetrahedron and relevance
 
 The structure, properties, processing, performance tetrahedron should be reflected at 5 different levels:
       
-      *Molecular level
-      *Crystal level
-      *Bulk powder level
-      *Granular level
-      *Finished product level
+*       Molecular level
+*       Crystal level
+*       Bulk powder level
+*       Granular level
+*       Finished product level
+
+Another source of inspiration is the Manufacturing Classification System initiative started a few years ago which attempt to capture pharmaceutical knowledge and provide a "_tool to pharmaceutical scientist to rank the feasibility of different processing routes for the manufacture of oral solid dosage forms based on selected properties of the API and needs of the formulation_"
