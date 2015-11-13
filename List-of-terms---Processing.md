@@ -2,7 +2,7 @@
 
 *      **Direct Compression (DC)** 
 *      **Granulation**
-* *     **Dry Granulation (DG)**
-* *     **Wet Granulation (WG)**
+*      *     **Dry Granulation (DG)**
+*      *     **Wet Granulation (WG)**
 *      **Other technologies (OT)**
 *      **Extrusion** 
