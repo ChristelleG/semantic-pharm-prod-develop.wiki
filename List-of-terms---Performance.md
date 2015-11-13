@@ -1,4 +1,4 @@
-Here a list of terms that pertains to **performance** (tentative definition: the desired properties of a material)
+Here a list of terms that pertains to **performance** (tentative definition: the desired properties of a material) - Initial idea: for each category define a list of targeted value (cf BCS or MCS)
 
 
 *    **Chemical Stability** - solid stability, force degradation, chiral analysis, impurities identification/qualification
