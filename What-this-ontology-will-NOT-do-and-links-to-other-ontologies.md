@@ -4,9 +4,9 @@ Trying to refine the scope of the ontology by explaining what it will NOT attemp
 
 
 The ontology will try to integrate those pre-existing ontologies
-- All analytical procedures and experiments this is adressed in [CHMO](https://github.com/rsc-ontologies/rsc-cmo)
-- Molecular structure:this is adressed in [chEBI](https://www.ebi.ac.uk/chebi/)
-- ChemInfo tools: [CHEMINF](https://github.com/egonw/semanticchemistry)
+- Chemical Method ontology [CHMO](https://github.com/rsc-ontologies/rsc-cmo) which adresses analytical methods
+- Chemical entities of biological interest [chEBI](https://www.ebi.ac.uk/chebi/) which adresses molecular structure
+- Chemical information ontology: [CHEMINF](https://github.com/egonw/semanticchemistry), especially the part on 2D-3D molecular descriptors
 
 
 Other considerations : links might also be provided to:
