@@ -9,7 +9,7 @@ Shall we distinguish between mechanical properties and physicochemical propertie
 *      **logP** - the logP is the logarithm of the octanol-water partition coefficient, which is determined from ratio of the molecules dissolved in octanol to those dissolved in pure un-ionized water upon mixture equilibration
 *     **logS** intrinsic aqueous solubility - measured by CheqSol method or shake-flask experiment 
 *     **enthalpy of sublimation** 
-*     **melting point** - is this the same as crystal melting point ?
+*     **melting point** - is this better at the crystal level ?
 *     **solubility**
 *     **permeability**
 *     **2D molecular descriptors** : physical properties, subdivided surface areas, atom counts and bond counts, Kier&Hall connectivity, Kappa Shape Indices, Adjancy and Distance Matrix Descriptor, Pharmacophore Feature Descriptors, Partial Charge Descriptors - maybe this category better in structure as they are derived directly from the molecular formula ?
