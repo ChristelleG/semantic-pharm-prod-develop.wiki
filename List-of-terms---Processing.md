@@ -1,4 +1,4 @@
-* Here a list of terms that pertains to the **Processing** in the material science tetrahedron framework
+* Here a list of terms that pertains to the **Processing** in the Material Science Tetrahedron framework
 
 *      **Direct Compression (DC)** 
 *      **Granulation**
