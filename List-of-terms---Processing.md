@@ -1,6 +1,5 @@
 * Here a list of terms that pertains to the **Processing** in the material science tetrahedron framework
 
-
 *      **Direct Compression (DC)** 
 *      **Granulation**
 *      **Dry Granulation (DG)**
