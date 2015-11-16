@@ -23,5 +23,4 @@ Here a list of terms that pertains to **structure** (tentative definition: the a
 
 
 #Finished product level : tablet
-*       **?Concentration of individual component**  I think we need to modelized at a point that the final product is a mixture of individual powders - not sure this is the right place older though ?
 *       **Porosity**
