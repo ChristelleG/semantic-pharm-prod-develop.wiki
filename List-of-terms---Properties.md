@@ -70,7 +70,6 @@ The below were extracted from [this publication](http://www.ncbi.nlm.nih.gov/pub
 *     **Granule shape**
 *     **Deformation behaviour**
 
-#Coating level - ?is this category relevant?
 
 #Finished product level: Tablet 
 *     **Tensile Strengh**
