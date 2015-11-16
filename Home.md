@@ -2,7 +2,7 @@ Welcome to the semantic-pharm-manufacturing wiki!
 
 The aim of this repository and wiki, besides sharing the ontology (when ready) to the world, is to get feedback from pharmaceutical development and ontology communities on the design and features of the pharmaceutical manufacturing ontology. Please do not hesitate to comment and argue any of the design choice make during the building process of the ontology. 
 
-Please use the links on the right (List of ...) to navigate the different terms/categories that are envisaged for inclusion in the ontology. Also have a look at the other pages "Question answering" and "What will NOT be included in the ontology and related ontologies".
+Please use the links on the right (List of ...) to navigate the different terms/categories that are envisaged for inclusion in the ontology. Also have a look at the other pages "Question answering" and "What will NOT be modelised in the ontology and related ontologies".
 
 #Ontology domain
 The aim of the pharmaceutical manufacturing ontology is to capture vocabulary and knowledge relevant to the formulation of pharmaceutical therapeutics (solid oral dosage form in the first step) and help the digital design of pharmaceutical products. 
