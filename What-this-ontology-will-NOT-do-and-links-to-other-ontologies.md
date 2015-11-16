@@ -1,5 +1,6 @@
 Trying to refine the scope of the ontology by explaining what it will NOT attempt to modelised, at least in the first iterations:
 - Related process analytical technology terms and in-line measurements
+- In-depth description of analytical instruments
 - Algorithm, models 
 
 
