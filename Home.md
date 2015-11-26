@@ -21,7 +21,7 @@ The structure, properties, processing, performance tetrahedron should be reflect
       
 *       Molecular level
 *       Crystal level
-*       Particule level
+*       Particle level
 *       Bulk powder level
 *       Granular level
 *       Finished product level
