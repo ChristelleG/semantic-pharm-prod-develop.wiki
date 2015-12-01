@@ -2,6 +2,8 @@ Here a list of terms that pertains to **properties** (tentative definition: an e
 
 Shall we distinguish between mechanical properties and physicochemical properties ?
 
+In BFO terms = quality ?
+
 #Molecular level
 *      **Mass**
 *      **Charge**
