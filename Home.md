@@ -1,6 +1,8 @@
 Welcome to the semantic-pharm-manufacturing wiki!
 
-The aim of this repository and wiki, besides sharing the ontology (when ready) to the world, is to get feedback from pharmaceutical development and ontology communities on the design and features of the pharmaceutical manufacturing ontology. Please do not hesitate to comment and argue any of the design choice make during the building process of the ontology. 
+AIM: To develop an ontology that represents the design and development of pharmaceutical product (based on the material science tetrahedron)
+
+The aim of this repository and wiki, besides sharing the ontology (when ready) to the world, is to get feedback from pharmaceutical product development and ontology communities on the design and features of the pharmaceutical product development ontology. Please do not hesitate to comment and argue any of the design choice make during the building process of the ontology. 
 
 Please use the links on the right (List of ...) to navigate the different terms/categories that are envisaged for inclusion in the ontology. Also have a look at the other pages "Question answering" and "What will NOT be modelised in the ontology and related ontologies".
 
@@ -8,14 +10,14 @@ Please use the links on the right (List of ...) to navigate the different terms/
 The aim of the pharmaceutical formulation ontology is to capture vocabulary and knowledge relevant to the formulation of pharmaceutical therapeutics (solid oral dosage form in the first step) and help the digital design of pharmaceutical products. 
 
 ##Related ontologies
-After a literature search it appears that one ontology related to pharmaceutical manufacturing has been developed at Purdue university: the [Purdue Ontology for Pharmaceutical Engineering (POPE)](http://link.springer.com/article/10.1007/s12247-010-9081-3) some years ago. Another pre-existing ontology is [OntoCAPE](http://www.avt.rwth-aachen.de/AVT/index.php?id=730&L=1) with a focus on chemistry computer aided process engineering. We will built upon those piece of work and aim at integrating other existing ontologies in the pharmaceutical/chemistry field, namely [ChEBI](http://www.ebi.ac.uk/chebi/), [cheminf](https://github.com/egonw/semanticchemistry) and [chmo](https://github.com/rsc-ontologies/rsc-cmo). We will also aim at using upper-level ontologies that are now well-established in the biomedical ontology communities ([BFO](http://www.obofoundry.org/ontology/bfo.html), [RO](https://github.com/oborel/obo-relations/), [OBI](http://www.obofoundry.org/ontology/obi.html) or [SIO](https://code.google.com/p/semanticscience/wiki/SIO)). We would be glad to hear about any pre-existing ontology that cover the pharmaceutical manufacturing field that we may have over-looked here.
+After a literature search it appears that one ontology related to pharmaceutical engineering has been developed at Purdue university: the [Purdue Ontology for Pharmaceutical Engineering (POPE)](http://link.springer.com/article/10.1007/s12247-010-9081-3) some years ago. Another pre-existing ontology is [OntoCAPE](http://www.avt.rwth-aachen.de/AVT/index.php?id=730&L=1) with a focus on chemistry computer aided process engineering. We will built upon those piece of work and aim at integrating other existing ontologies in the pharmaceutical/chemistry field, namely [ChEBI](http://www.ebi.ac.uk/chebi/), [cheminf](https://github.com/egonw/semanticchemistry) and [chmo](https://github.com/rsc-ontologies/rsc-cmo). We will also aim at using upper-level ontologies that are now well-established in the biomedical ontology communities ([BFO](http://www.obofoundry.org/ontology/bfo.html), [RO](https://github.com/oborel/obo-relations/), [OBI](http://www.obofoundry.org/ontology/obi.html) or [SIO](https://code.google.com/p/semanticscience/wiki/SIO)). We would be glad to hear about any pre-existing ontology that cover the pharmaceutical manufacturing field that we may have over-looked here.
 
 
 #Ontology Skeleton
-The intial idea is to build the ontology around the Material Science Tetrahedron framework
+The initial idea is to build the ontology around the Material Science Tetrahedron framework
 ![Material Science Tetrahedron framework](https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Materials_science_tetrahedron%3Bstructure%2C_processing%2C_performance%2C_and_proprerties.svg/460px-Materials_science_tetrahedron%3Bstructure%2C_processing%2C_performance%2C_and_proprerties.svg.png)
 
-A paper explaining the concept of the material science tetrahedron and relevance to pharmaceutical manufacturing can be found [here](http://www.ncbi.nlm.nih.gov/pubmed/18781623) 
+A paper explaining the concept of the material science tetrahedron and relevance to pharmaceutical product development can be found [here](http://www.ncbi.nlm.nih.gov/pubmed/18781623) 
 
 The structure, properties, processing, performance tetrahedron should be reflected at different levels:
       
