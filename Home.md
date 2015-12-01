@@ -1,6 +1,6 @@
-Welcome to the semantic-pharm-manufacturing wiki!
+Welcome to the semantic-pharm-prod-develop wiki!
 
-AIM: To develop an ontology that represents the design and development of pharmaceutical product (based on the material science tetrahedron)
+**AIM: To develop an ontology that represents the design and development of pharmaceutical product (based on the Material Science Tetrahedron)**
 
 The aim of this repository and wiki, besides sharing the ontology (when ready) to the world, is to get feedback from pharmaceutical product development and ontology communities on the design and features of the pharmaceutical product development ontology. Please do not hesitate to comment and argue any of the design choice make during the building process of the ontology. 
 
