@@ -6,11 +6,11 @@ Please use the links on the right (List of ...) to navigate the different terms/
 
 #Ontology domain
 
-**AIM: To develop an ontology that represents the design and development of new pharmaceutical formulation (based on the Material Science Tetrahedron)**
+**AIM: To develop an ontology that represents the design and development of new pharmaceutical products (based on the Material Science Tetrahedron)**
 
 Proposed name: The ontology for Pharmaceutical Product Design and Development (OPHPDD)
 
-From NCI THesaurus: "A pharmaceutical formulation is the composition of a dosage form, including the characteristics of its raw materials and the operations required to process it." 
+Pharmaceutical Formulation definition From NCI THesaurus: "A pharmaceutical formulation is the composition of a dosage form, including the characteristics of its raw materials and the operations required to process it." 
 
 ##Related ontologies
 After a literature search it appears that one ontology related to pharmaceutical engineering has been developed at Purdue university: the [Purdue Ontology for Pharmaceutical Engineering (POPE)](http://link.springer.com/article/10.1007/s12247-010-9081-3) some years ago. Another pre-existing ontology is [OntoCAPE](http://www.avt.rwth-aachen.de/AVT/index.php?id=730&L=1) with a focus on chemistry computer aided process engineering. We will built upon those piece of work and aim at integrating other existing ontologies in the pharmaceutical/chemistry field, namely [ChEBI](http://www.ebi.ac.uk/chebi/), [cheminf](https://github.com/egonw/semanticchemistry) and [chmo](https://github.com/rsc-ontologies/rsc-cmo). We will also aim at using upper-level ontologies that are now well-established in the biomedical ontology communities ([BFO](http://www.obofoundry.org/ontology/bfo.html), [RO](https://github.com/oborel/obo-relations/), [OBI](http://www.obofoundry.org/ontology/obi.html) or [SIO](https://code.google.com/p/semanticscience/wiki/SIO)). We would be glad to hear about any pre-existing ontology that cover the pharmaceutical manufacturing field that we may have over-looked here.
