@@ -8,7 +8,7 @@ Please use the links on the right (List of ...) to navigate the different terms/
 
 **AIM: To develop an ontology that represents the design and development of new pharmaceutical products (based on the Material Science Tetrahedron)**
 
-Proposed name: The ontology for Pharmaceutical Product Design and Development (OPHPDD)
+Proposed name: The Ontology for Digital Design of Pharmaceutical Therapeutics (ODDoPT)
 
 Pharmaceutical Formulation definition From NCI THesaurus: "A pharmaceutical formulation is the composition of a dosage form, including the characteristics of its raw materials and the operations required to process it." 
 
