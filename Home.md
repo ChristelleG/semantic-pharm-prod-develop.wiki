@@ -1,3 +1,5 @@
+*This ontology is being developed as part of the ADDoPT  (Advanced Digital Design of Pharmaceutical Therapeutics) project. ADDoPT is a collaboration instigated by the Medicines Manufacturing Industry Partnership. It is part funded under the Advanced Manufacturing Supply Chain Initiative, a BIS initiative delivered by Finance Birmingham and Birmingham City Council. For more information please see [ADDoPT](https://www.addopt.org/)*
+
 Welcome to the semantic-pharm-prod-develop wiki!
 
 The aim of this repository and wiki, besides sharing the ontology (when ready) to the world, is to get feedback from pharmaceutical product development and ontology communities on the design and features of the pharmaceutical product development ontology. Please do not hesitate to comment and argue any of the design choice make during the building process of the ontology. 
