@@ -1,4 +1,4 @@
-<img src="https://github.com/ChristelleG/semantic-pharm-prod-develop/blob/master/ADDoPT-logo-MAIN-with-text.png" width="48">
+<img src="https://github.com/ChristelleG/semantic-pharm-prod-develop/blob/master/ADDoPT-logo-MAIN-with-text.png" width="150">
 
 *This ontology is being developed as part of the ADDoPT  (Advanced Digital Design of Pharmaceutical Therapeutics) project. ADDoPT is a collaboration instigated by the Medicines Manufacturing Industry Partnership. It is part funded under the Advanced Manufacturing Supply Chain Initiative, a BIS initiative delivered by Finance Birmingham and Birmingham City Council. For more information please see [ADDoPT](https://www.addopt.org/)*
 
